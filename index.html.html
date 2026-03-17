@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Jarvis AI</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#111;
+color:white;
+text-align:center;
+}
+
+#chatbox{
+width:80%;
+height:350px;
+margin:auto;
+overflow-y:auto;
+border:1px solid #444;
+padding:10px;
+background:#000;
+}
+
+.message{
+margin:8px 0;
+}
+
+.user{
+color:#00e5ff;
+}
+
+.jarvis{
+color:#00ff9c;
+}
+
+#chatInput{
+width:70%;
+padding:10px;
+margin-top:10px;
+}
+
+button{
+padding:10px 20px;
+background:#00ff9c;
+border:none;
+cursor:pointer;
+}
+
+#status{
+margin-top:10px;
+color:#aaa;
+}
+
+</style>
+
+</head>
+
+<body onload="startJarvis()">
+
+<h1>Jarvis AI Assistant</h1>
+
+<div id="chatbox"></div>
+
+<input id="chatInput" placeholder="Type message..." />
+<button onclick="sendText()">Send</button>
+
+<p id="status">Starting...</p>
+
+<script src="jarvis.js"></script>
+
+</body>
+</html>
